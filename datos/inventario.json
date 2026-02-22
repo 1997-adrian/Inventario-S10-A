@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Celular",
+    "cantidad": 6,
+    "precio": 250.0
+  },
+  {
+    "id": 2,
+    "nombre": "tablet",
+    "cantidad": 2,
+    "precio": 450.0
+  },
+  {
+    "id": 3,
+    "nombre": "televisor",
+    "cantidad": 2,
+    "precio": 529.0
+  }
+]
